@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Café Altura Maya</title>
+
+<!-- FUENTES PREMIUM -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+/* TITULOS */
+h1,h2,h3{
+    font-family:'Playfair Display',serif;
+    letter-spacing:1px;
+}
+
+h1{font-size:60px;}
+h2{
+    font-size:32px;
+    margin-bottom:20px;
+    text-align:center;
+}
+h3{font-size:22px;}
+
+p{
+    font-size:16px;
+    line-height:1.7;
+}
+
+/* LINEA */
+.section h2::after{
+    content:'';
+    width:60px;
+    height:3px;
+    background:#c89b6d;
+    display:block;
+    margin:10px auto;
+}
+
+/* NAV */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 50px;
+    background:rgba(0,0,0,0.6);
+    z-index:1000;
+}
+
+nav img{width:60px;}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+               url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:0 80px;
+    color:white;
+}
+
+.hero p{margin:20px 0;max-width:500px;}
+
+.btn{
+    background:#c89b6d;
+    padding:12px 25px;
+    border-radius:25px;
+    text-decoration:none;
+    color:white;
+}
+
+/* SECCION */
+.section{
+    padding:80px 60px;
+    background:#f5f1eb;
+    color:#3e2c23;
+}
+
+/* ANTECEDENTE */
+.antecedente{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.antecedente img{
+    width:350px;
+    border-radius:15px;
+}
+
+/* SECCION OSCURA */
+.dark{
+    background:linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.85)),
+               url('https://images.unsplash.com/photo-1447933601403-0c6688de566e');
+    background-size:cover;
+    color:white;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    border: 1px solid #c89b6d;
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card p{
+    text-align:justify;
+}
+
+/* VALORES */
+.valores{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.valor{
+    width:200px;
+    margin:10px;
+    font-weight:500;
+}
+
+/* UBICACION */
+.ubicacion{
+    display:flex;
+    gap:40px;
+    align-items:center;
+}
+
+.ubicacion img{
+    width:450px;
+    border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+    background:#1e140f;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<img src="logo.png">
+<div>
+<a href="#">Inicio</a>
+<a href="#">Nosotros</a>
+<a href="#">Valores</a>
+<a href="#">Ubicación</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Café de Altura de México</h1>
+<p>
+Exportamos café premium mexicano a mercados internacionales,
+ofreciendo calidad, tradición y excelencia en cada grano.
+</p>
+<a href="#" class="btn">Conocer Más</a>
+</div>
+</section>
+
+<!-- ANTECEDENTE -->
+<section class="section">
+<h2>Antecedente</h2>
+
+<div class="antecedente">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+
+<p>
+Café Altura Maya surge como una iniciativa enfocada en la producción, comercialización y exportación de café de altura mexicano. 
+El proyecto nace a partir del reconocimiento de la calidad del café cultivado en regiones de altura del sureste de México, 
+donde las condiciones climáticas y el conocimiento tradicional de los productores mayas permiten obtener granos con características únicas de aroma y sabor. 
+
+<br><br>
+
+Ante el crecimiento de la demanda internacional de café de especialidad, especialmente en el mercado europeo, la empresa identifica a Francia como un destino estratégico 
+para posicionar un producto que combine calidad, origen y tradición, promoviendo al mismo tiempo el comercio responsable y el valor cultural del café mexicano.
+</p>
+
+</div>
+</section>
+
+<!-- MISION VISION OBJETIVO -->
+<section class="section dark">
+<div class="cards">
+
+<div class="card">
+<h3>Misión</h3>
+<p>
+Producir, comercializar y exportar café de altura mexicano de alta calidad, cultivado en las regiones del sureste de México por productores mayas, preservando el conocimiento tradicional y las prácticas responsables. Café Altura Maya busca ofrecer al mercado internacional un producto con identidad, aroma y sabor únicos, promoviendo el comercio justo, el desarrollo de las comunidades productoras y la difusión del valor cultural del café mexicano.
+</p>
+</div>
+
+<div class="card">
+<h3>Visión</h3>
+<p>
+Ser una empresa mexicana líder en la producción y exportación de café de altura de especialidad, reconocida en el mercado internacional, particularmente en Europa, por la excelencia de sus productos, el respeto a la tradición de los productores mayas y su compromiso con la sostenibilidad, el comercio responsable y la promoción de la identidad cultural del café mexicano.
+</p>
+</div>
+
+<div class="card">
+<h3>Objetivo</h3>
+<p>
+Producir y exportar café de altura mexicano de alta calidad hacia el mercado internacional, especialmente al europeo, mediante procesos responsables de cultivo, procesamiento y comercialización, que resaltan el origen, la tradición y el valor cultural del café producido por comunidades mayas del sureste de México, contribuyendo al desarrollo económico sostenible de los productores y al posicionamiento del café mexicano en el extranjero.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- VALORES -->
+<section class="section">
+<h2>Valores</h2>
+<div class="valores">
+<div class="valor">Calidad</div>
+<div class="valor">Honestidad</div>
+<div class="valor">Sustentabilidad</div>
+<div class="valor">Responsabilidad Social</div>
+<div class="valor">Compromiso</div>
+</div>
+</section>
+
+<!-- UBICACION -->
+<section class="section">
+<h2>Ubicación</h2>
+<div class="ubicacion">
+<img src="ubicacion.jpg">
+<p>
+Región cafetalera del sureste de México<br>
+Yucatán, México
+</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Café Altura Maya</p>
+</footer>
+
+</body>
+</html>
